@@ -2,7 +2,7 @@
 
 <h1 align="center">Nova</h1>
 
-<p align="center">A private AI assistant for Windows. Use Google's Gemini, or run AI models entirely on your own computer, with no internet needed.</p>
+<p align="center">One place on Windows to run AI models: local models that run entirely on your own computer (private, no internet needed) and cloud models like Google's Gemini, side by side.</p>
 
 ## Download
 
