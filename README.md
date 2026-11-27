@@ -21,5 +21,10 @@ Nova asks for your name, then (optionally) a **Gemini API key**. Each person use
 - Chats, memory and downloaded models stay on your computer.
 - Messages you send to Gemini (with any pictures or saved memories) go to Google under your own key.
 - Models are downloaded from huggingface.co.
+- The installed version checks this page for new versions and updates itself (you can turn that off in Settings). Nova contacts nothing else.
 
-Requires Windows 10 or 11 (64-bit). The installer is not code-signed.
+## Updates
+
+From 1.0.0 on, the installed version updates itself: new versions download in the background and install when you click **Restart to update** (or next time you close Nova). If you have 0.5.x, download 1.0.0 once by hand.
+
+Requires Windows 10 or 11 (64-bit). The installer is not code-signed. Nova is provided as is, without warranty; each model has its own licence (see its model page).
