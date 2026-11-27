@@ -19,7 +19,7 @@ Nova asks for your name, then (optionally) a **Gemini API key**. Each person use
 ## Privacy
 
 - Chats, memory and downloaded models stay on your computer.
-- Messages you send to Gemini (with any pictures or saved memories) go to Google under your own key.
+- Messages you send to Gemini (with any pictures or saved memories) go to Google under your own key. Messages to another provider you connect (OpenAI, OpenRouter, Groq...) go to that provider.
 - Models are downloaded from huggingface.co.
 - The installed version checks this page for new versions and updates itself (you can turn that off in Settings). Nova contacts nothing else.
 
